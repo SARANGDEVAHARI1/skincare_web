@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-label="Pore Poise Clay Mask jar">
+  <rect width="520" height="520" fill="#ecf2ee"/>
+  <ellipse cx="260" cy="424" rx="134" ry="26" fill="#18302a" opacity="0.12"/>
+  <rect x="138" y="190" width="244" height="190" rx="58" fill="#ffffff"/>
+  <ellipse cx="260" cy="190" rx="120" ry="38" fill="#176348"/>
+  <rect x="178" y="238" width="164" height="80" rx="24" fill="#b7c8bd"/>
+  <text x="260" y="283" text-anchor="middle" font-family="Arial" font-weight="700" font-size="34" fill="#18302a">Loom</text>
+  <text x="260" y="334" text-anchor="middle" font-family="Arial" font-size="18" fill="#40564b">Clay Mask</text>
+</svg>

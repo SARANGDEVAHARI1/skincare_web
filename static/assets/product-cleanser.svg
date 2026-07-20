@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-label="Dew Reset Gel Cleanser bottle">
+  <rect width="520" height="520" fill="#eaf8f1"/>
+  <ellipse cx="260" cy="438" rx="122" ry="24" fill="#18302a" opacity="0.12"/>
+  <rect x="205" y="70" width="110" height="52" rx="18" fill="#176348"/>
+  <rect x="164" y="116" width="192" height="318" rx="52" fill="#ffffff"/>
+  <rect x="188" y="166" width="144" height="188" rx="28" fill="#bdebd7"/>
+  <path d="M202 192C242 164 298 168 328 208V330H202Z" fill="#f6fffa"/>
+  <text x="260" y="250" text-anchor="middle" font-family="Arial" font-weight="700" font-size="34" fill="#18302a">Loom</text>
+  <text x="260" y="291" text-anchor="middle" font-family="Arial" font-size="19" fill="#278663">Gel Cleanser</text>
+</svg>

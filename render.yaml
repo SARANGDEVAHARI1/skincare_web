@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: loom-skincare
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python app.py"

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-label="Cloud Quench Hyaluronic Serum bottle">
+  <rect width="520" height="520" fill="#fff2ed"/>
+  <ellipse cx="260" cy="438" rx="106" ry="24" fill="#18302a" opacity="0.12"/>
+  <rect x="220" y="50" width="80" height="58" rx="18" fill="#176348"/>
+  <rect x="184" y="94" width="152" height="344" rx="52" fill="#ffffff"/>
+  <rect x="206" y="154" width="108" height="204" rx="28" fill="#ffb9a8"/>
+  <path d="M224 188C250 166 288 168 312 196V334H224Z" fill="#fff9f5"/>
+  <text x="260" y="258" text-anchor="middle" font-family="Arial" font-weight="700" font-size="31" fill="#18302a">Loom</text>
+  <text x="260" y="298" text-anchor="middle" font-family="Arial" font-size="18" fill="#a04432">Serum</text>
+</svg>

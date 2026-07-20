@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-label="Calm Cocoon Recovery Toner bottle">
+  <rect width="520" height="520" fill="#f8f0ff"/>
+  <ellipse cx="260" cy="438" rx="104" ry="24" fill="#18302a" opacity="0.12"/>
+  <rect x="210" y="60" width="100" height="50" rx="17" fill="#176348"/>
+  <rect x="174" y="104" width="172" height="334" rx="48" fill="#ffffff"/>
+  <rect x="198" y="158" width="124" height="190" rx="26" fill="#d8c9f6"/>
+  <path d="M214 196C248 166 294 174 322 206V332H214Z" fill="#fbf8ff"/>
+  <text x="260" y="252" text-anchor="middle" font-family="Arial" font-weight="700" font-size="32" fill="#18302a">Loom</text>
+  <text x="260" y="294" text-anchor="middle" font-family="Arial" font-size="18" fill="#62528d">Toner</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-label="Glow Thread Vitamin C Drops bottle">
+  <rect width="520" height="520" fill="#fff3e9"/>
+  <ellipse cx="260" cy="438" rx="100" ry="24" fill="#18302a" opacity="0.12"/>
+  <rect x="220" y="48" width="80" height="58" rx="18" fill="#176348"/>
+  <rect x="184" y="94" width="152" height="344" rx="52" fill="#ffffff"/>
+  <rect x="207" y="154" width="106" height="204" rx="28" fill="#ffcf86"/>
+  <path d="M224 198C256 166 290 172 314 204V336H224Z" fill="#fff9ec"/>
+  <text x="260" y="252" text-anchor="middle" font-family="Arial" font-weight="700" font-size="31" fill="#18302a">Loom</text>
+  <text x="260" y="294" text-anchor="middle" font-family="Arial" font-size="19" fill="#a86100">Vit C</text>
+</svg>

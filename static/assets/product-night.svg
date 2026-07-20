@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-label="Night Weave Retinal Cream tube">
+  <rect width="520" height="520" fill="#eaf2ff"/>
+  <ellipse cx="260" cy="438" rx="106" ry="24" fill="#18302a" opacity="0.12"/>
+  <rect x="190" y="92" width="140" height="342" rx="44" fill="#ffffff"/>
+  <rect x="214" y="68" width="92" height="48" rx="16" fill="#176348"/>
+  <rect x="214" y="158" width="92" height="182" rx="24" fill="#9fc5ff"/>
+  <circle cx="262" cy="214" r="34" fill="#e8f1ff"/>
+  <path d="M262 182a32 32 0 1 0 28 48 36 36 0 0 1-28-48Z" fill="#385f91"/>
+  <text x="260" y="286" text-anchor="middle" font-family="Arial" font-weight="700" font-size="30" fill="#18302a">Loom</text>
+  <text x="260" y="326" text-anchor="middle" font-family="Arial" font-size="18" fill="#385f91">Night Cream</text>
+</svg>

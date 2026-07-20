@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loom Skincare</title>
+  <meta name="description" content="Loom skincare store demo with cleansers, serums, moisturisers, sunscreen, and routines.">
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div class="promo-strip">Free shipping over Rs 899 + Rs 150 off routines</div>
+
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Loom home">
+      <span class="brand-mark">L</span>
+      <span>Loom</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#shop">Shop</a>
+      <a href="#concerns">Concerns</a>
+      <a href="#routine">Routine</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" type="button" aria-label="Focus search">
+        <span aria-hidden="true">/</span>
+      </button>
+      <button class="cart-button" id="cartOpen" type="button" aria-label="Open cart">
+        <span class="cart-symbol" aria-hidden="true">Bag</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Loom skincare">
+      <img src="/static/assets/hero-loom.svg" alt="" class="hero-art">
+      <div class="hero-content">
+        <p class="eyebrow">Barrier-first skincare</p>
+        <h1>Loom</h1>
+        <p class="hero-copy">Clean, cheerful formulas for skin that wants less noise and more glow.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#shop">Shop bestsellers</a>
+          <a class="secondary-link" href="#routine">Build a routine</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="category-band" aria-label="Popular categories">
+      <button class="category-pill active" data-category="All" type="button">All</button>
+      <button class="category-pill" data-category="Cleanser" type="button">Cleanser</button>
+      <button class="category-pill" data-category="Serum" type="button">Serum</button>
+      <button class="category-pill" data-category="Moisturiser" type="button">Moisturiser</button>
+      <button class="category-pill" data-category="Sunscreen" type="button">Sunscreen</button>
+      <button class="category-pill" data-category="Mask" type="button">Mask</button>
+    </section>
+
+    <section class="offer-grid" aria-label="Current offers">
+      <article class="offer-card mint">
+        <span>Routine deal</span>
+        <strong>Save Rs 150 on full-face sets</strong>
+      </article>
+      <article class="offer-card coral">
+        <span>New at Loom</span>
+        <strong>Cloud Quench Serum is here</strong>
+      </article>
+      <article class="offer-card blue">
+        <span>Skin quiz</span>
+        <strong>Match by concern in seconds</strong>
+      </article>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <p class="eyebrow">Shop Loom</p>
+        <h2>Skincare that fits your day</h2>
+      </div>
+
+      <div class="shop-layout">
+        <aside class="filters" aria-label="Product filters">
+          <label class="search-box">
+            <span>Search</span>
+            <input id="searchInput" type="search" placeholder="serum, sunscreen, hydration">
+          </label>
+
+          <label>
+            <span>Skin concern</span>
+            <select id="concernFilter">
+              <option value="All">All concerns</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Price</span>
+            <select id="priceFilter">
+              <option value="All">All prices</option>
+              <option value="0-550">Under Rs 550</option>
+              <option value="551-750">Rs 551 - Rs 750</option>
+              <option value="751-1200">Rs 751+</option>
+            </select>
+          </label>
+
+          <fieldset>
+            <legend>Highlights</legend>
+            <label class="check-row">
+              <input id="bestFilter" type="checkbox">
+              <span>Bestsellers and top picks</span>
+            </label>
+            <label class="check-row">
+              <input id="newFilter" type="checkbox">
+              <span>New arrivals</span>
+            </label>
+          </fieldset>
+        </aside>
+
+        <div class="product-area">
+          <div class="product-toolbar">
+            <p id="productCount" aria-live="polite">Loading products...</p>
+            <select id="sortSelect" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="price-low">Price: low to high</option>
+              <option value="price-high">Price: high to low</option>
+              <option value="rating">Top rated</option>
+            </select>
+          </div>
+          <div class="product-grid" id="productGrid"></div>
+          <p class="empty-state" id="emptyState" hidden>No Loom products match this filter.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="concern-section" id="concerns">
+      <div class="section-heading">
+        <p class="eyebrow">Choose by concern</p>
+        <h2>Small routines, clear goals</h2>
+      </div>
+      <div class="concern-grid">
+        <article><span>Hydration</span><strong>Cloud-soft layers for thirsty skin</strong></article>
+        <article><span>Oil control</span><strong>Fresh gel textures without a stripped feel</strong></article>
+        <article><span>Barrier repair</span><strong>Ceramides, oats, and calm comfort</strong></article>
+        <article><span>Dullness</span><strong>Brightening drops for daily glow</strong></article>
+      </div>
+    </section>
+
+    <section class="routine-section" id="routine">
+      <img src="/static/assets/routine-flatlay.svg" alt="Loom routine products arranged with leaves and water drops">
+      <div>
+        <p class="eyebrow">Starter routine</p>
+        <h2>Cleanse, treat, seal, protect.</h2>
+        <p>Begin with Dew Reset, layer Cloud Quench or Glow Thread, follow with Barrier Bloom, and finish every morning with Sunveil SPF 50.</p>
+        <button class="primary-button" id="routineAdd" type="button">Add routine to bag</button>
+      </div>
+    </section>
+
+    <section class="reviews-section" id="reviews">
+      <div class="section-heading">
+        <p class="eyebrow">Customer notes</p>
+        <h2>Fresh from the Loom shelf</h2>
+      </div>
+      <div class="review-grid">
+        <figure>
+          <blockquote>"The cleanser feels fresh but never squeaky. My morning routine finally feels easy."</blockquote>
+          <figcaption>Aarohi, combination skin</figcaption>
+        </figure>
+        <figure>
+          <blockquote>"Cloud Quench sits beautifully under sunscreen. The glow is soft, not sticky."</blockquote>
+          <figcaption>Naina, dry skin</figcaption>
+        </figure>
+        <figure>
+          <blockquote>"Barrier Bloom saved my winter skin. It feels plush without being heavy."</blockquote>
+          <figcaption>Mira, sensitive skin</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div>
+        <p class="eyebrow">Loom letters</p>
+        <h2>Skin notes, drops, and gentle offers.</h2>
+      </div>
+      <form id="newsletterForm">
+        <input type="email" placeholder="you@example.com" aria-label="Email address" autocomplete="email">
+        <button type="submit">Join</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>Loom</strong>
+      <p>Original demo skincare storefront built for catalog browsing and cart checkout.</p>
+    </div>
+    <div>
+      <span>Shop</span>
+      <a href="#shop">Products</a>
+      <a href="#routine">Routine</a>
+      <a href="#concerns">Concerns</a>
+    </div>
+    <div>
+      <span>Care</span>
+      <a href="#">Shipping</a>
+      <a href="#">Returns</a>
+      <a href="#">Contact</a>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <p class="eyebrow">Your bag</p>
+        <h2>Loom cart</h2>
+      </div>
+      <button class="icon-btn" id="cartClose" type="button" aria-label="Close cart">x</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-summary">
+      <div><span>Subtotal</span><strong id="cartSubtotal">Rs 0</strong></div>
+      <div><span>Discount</span><strong id="cartDiscount">Rs 0</strong></div>
+      <div><span>Shipping</span><strong id="cartShipping">Rs 0</strong></div>
+      <div class="total"><span>Total</span><strong id="cartTotal">Rs 0</strong></div>
+    </div>
+    <form class="checkout-form" id="checkoutForm">
+      <label>Name<input name="name" autocomplete="name" minlength="2" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Phone<input name="phone" autocomplete="tel" inputmode="tel" minlength="10" required></label>
+      <label>Address<textarea name="address" rows="3" autocomplete="street-address" minlength="8" required></textarea></label>
+      <div class="form-row">
+        <label>City<input name="city" autocomplete="address-level2" required></label>
+        <label>PIN code<input name="pincode" inputmode="numeric" pattern="[0-9]{6}" autocomplete="postal-code" required></label>
+      </div>
+      <p class="form-message" id="formMessage" role="status"></p>
+      <button class="primary-button checkout-button" type="submit">Place demo order</button>
+    </form>
+  </aside>
+
+  <dialog class="product-dialog" id="productDialog">
+    <button class="icon-btn dialog-close" id="dialogClose" type="button" aria-label="Close product details">x</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
